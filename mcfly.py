@@ -804,6 +804,14 @@ class StringLengthNode:
     return f"strlen({valuesList})"
 
 @dataclass
+class DigitLengthNode:
+  values: list
+
+  def __repr__(self):
+    valuesList = ", ".join(map(str, self.values))
+    return f"digitlen({valuesList})"
+
+@dataclass
 class CountNode:
   values: list
 
