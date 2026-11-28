@@ -796,6 +796,14 @@ class ConditionalNode:
     return " ".join(parts)
 
 @dataclass
+class StringLengthNode:
+  values: list
+
+  def __repr__(self):
+    valuesList = ", ".join(map(str, self.values))
+    return f"strlen({valuesList})"
+
+@dataclass
 class CountNode:
   values: list
 
