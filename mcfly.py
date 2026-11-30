@@ -1296,6 +1296,9 @@ class Parser:
     if token.type == TokenType.STRING_LENGTH:
       return self.stringLengthExpr()
 
+    if token.type == TokenType.DIGIT_LENGTH:
+      return self.digitLengthExpr()
+
     if token.type == TokenType.NUMBER_TYPE:
       return self.numberTypeExpr()
 
@@ -1797,6 +1800,26 @@ class Parser:
     self.expect(TokenType.RPAREN)
 
     return StringLengthNode(values)
+
+  def digitLengthExpr(self):
+    self.expect(TokenType.DIGIT_LENGTH)
+
+    # Require parentheses
+    self.expect(TokenType.LPAREN)
+
+    values = []
+
+    # If not empty
+    if self.current_token is not None and self.current_token.type != TokenType.RPAREN:
+        values.append(self.expr())
+
+        while self.current_token is not None and self.current_token.type == TokenType.COMMA:
+            self.advance()
+            values.append(self.expr())
+
+    self.expect(TokenType.RPAREN)
+
+    return DigitLengthNode(values)
 
   def numberTypeExpr(self):
     self.expect(TokenType.NUMBER_TYPE)
