@@ -2543,6 +2543,22 @@ class Interpreter:
     else:
       return modes
 
+  def visit_StringLengthNode(self, node):
+    lengths = []
+
+    for value_node in node.values:
+      value = self.visit(value_node)
+
+      if not isinstance(value, str):
+        raise Exception("Error: strLen() expects string values")
+
+      lengths.append(len(value))
+
+    if len(lengths) == 1:
+      return lengths[0]
+
+    return lengths
+
   def visit_SquareNode(self, node):
 
     def apply_square(value):
