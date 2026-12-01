@@ -2582,6 +2582,22 @@ class Interpreter:
 
     return lengths
 
+  def visit_DigitLengthNode(self, node):
+    lengths = []
+
+    for value_node in node.values:
+      value = self.visit(value_node)
+
+      if not isinstance(value, (int, Decimal)) or isinstance(value, bool):
+        raise Exception("Error: digitLen() expects numeric values")
+
+      lengths.append(len(str(abs(value)).replace(".", "")))
+
+    if len(lengths) == 1:
+      return lengths[0]
+
+    return lengths
+
   def visit_SquareNode(self, node):
 
     def apply_square(value):
