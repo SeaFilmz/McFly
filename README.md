@@ -45,6 +45,9 @@ McFly coding language is a math- and statistics-focused programmable calculator 
 - `range()` returns the difference between the maximum and minimum values of the given inputs.
 
 
+### Utility Functions
+
+
 ### Comparison Operations 
   
 - `==` for comparing if 2 values are equal. Works with numbers, strings and boolean values.
