@@ -47,6 +47,8 @@ McFly coding language is a math- and statistics-focused programmable calculator 
 
 ### Utility Functions
 
+- `strLen()` returns the number of characters in a string. It supports a single string, multiple strings, string variables, and applies to each string individually when given multiple values.
+
 
 ### Comparison Operations 
   
