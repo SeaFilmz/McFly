@@ -152,6 +152,13 @@ User-Defined Functions are immutable blocks of reusable logic.
 - `:` marks the transition from the function name to its code.
 - `end` signals the official end of the function block.
 
+Example
+```
+fun evenOdd(#number): if even?(#number): "Even" elif odd?(#number): "Odd" else: "Something Else" end end
+
+evenOdd(3)
+```
+
 
 ### Comments
 
