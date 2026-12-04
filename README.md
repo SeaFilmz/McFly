@@ -64,7 +64,7 @@ McFly coding language is a math- and statistics-focused programmable calculator 
 ### Boolean Operations
   
 - `and` checks if both values are `True`. If so, then it will output `True`, else it will output `False`.
-- `nand` is the opposite of `and`. `nand` is checks if 0 or 1 values is `True`. If so, then it will output `True`, else it will output `False`.
+- `nand` is the opposite of `and`. `nand` checks if 0 or 1 values is `True`. If so, then it will output `True`, else it will output `False`.
 - `or` checks if at least 1 or 2 values is `True`. If so, then it will output `True`, else it will output `False`.
 - `xor` checks if 1 of 2 values is `True`. If so then it will output `True` else it will output `False`.
 - `nor` is the opposite of `or`. `nor` checks for if both values are `False` if so then it will output `True`, else it will output `False`.
