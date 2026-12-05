@@ -10,8 +10,8 @@ McFly coding language is a math- and statistics-focused programmable calculator 
 
 ## The components of McFly:
 
-### Arithmetic Operators 
-  
+### Arithmetic Operators
+
 - `+` for addition.
 - `-` for subtraction.
 - `*` for multiplication.
@@ -51,8 +51,8 @@ McFly coding language is a math- and statistics-focused programmable calculator 
 - `digitLen()` returns the number of digits in a numeric value. It supports a single number, multiple numbers, a number variable, or a list (including list variables). When given multiple values or a list, the function applies to each item individually.
 
 
-### Comparison Operations 
-  
+### Comparison Operations
+
 - `==` for comparing if 2 values are equal. Works with numbers, strings and boolean values.
 - `>` for comparing if 1 number is greater than another number.
 - `<` for comparing if 1 number is less than another number.
@@ -62,7 +62,7 @@ McFly coding language is a math- and statistics-focused programmable calculator 
 
 
 ### Boolean Operations
-  
+
 - `and` checks if both values are `True`. If so, then it will output `True`, else it will output `False`.
 - `nand` is the opposite of `and`. `nand` checks if 0 or 1 values is `True`. If so, then it will output `True`, else it will output `False`.
 - `or` checks if at least 1 or 2 values is `True`. If so, then it will output `True`, else it will output `False`.
@@ -84,10 +84,10 @@ McFly coding language is a math- and statistics-focused programmable calculator 
 - `str?()` checks if a value is a string. It supports a single value, multiple values, number variables, string variables, and list variables. When given multiple values or a list variable, it checks each value individually.
 - `zero?()` checks if a number is equal to 0 using math rules. It supports a single value, multiple values, number variables, string variables, and list variables. When given multiple values or a list variable, it checks each value individually.
 - `list?` checks whether a value is of type list.
-  
-  
+
+
 ### String Command
-- `"` is used at the beginning and end of text to convert it to a string. 
+- `"` is used at the beginning and end of text to convert it to a string.
 >💡 The string output is printed without including the beginning and ending quotation marks.
 
 
@@ -108,7 +108,7 @@ Indexes are used to access individual items in a list by their position. Indexes
 
 
 ### Constants
-  
+
 - `#pi` is equal to `3.141592653589793`
 - `#tau` is equal to `6.283185307179586`
 - `#e` is equal to `2.718281828459045`
@@ -168,7 +168,7 @@ evenOdd(3)
 
 ## Examples:
 - Input: `3+3-3*3/3` Outputs: `3`
-- Input: `#pi` Outputs: `3.141592653589793` 
+- Input: `#pi` Outputs: `3.141592653589793`
 - Input: `3+#pi*2` Outputs: `9.283185307179586`
 - Input: `3.0==3` Outputs: `True`
 - Input: `3.14==3.5` Outputs: `False`
@@ -179,7 +179,7 @@ evenOdd(3)
 ## Upcoming Features:
 
 
-## Optimizations:  
+## Optimizations:
 
 ## How to run McFly on Windows:
 
@@ -202,8 +202,8 @@ evenOdd(3)
 14. In that tab right click and select New File... from that menu.
 15. Type the name of file with the extension `.mcfly` (example: `test.mcfly`) and press Enter.
 16. Write your McFly code in that file.
-18. Open Terminal pressing Ctrl + Shift + ` keys.
-19. At the botton below your code a box opened. Make sure your in the TERMINAL tab of that box. In that tab type `python3 mcfly.py test.mcfly` and press Enter. You should see the results of your code populate in that box. If the results did not populate in the box try typing python mcfly.py test.mcfly instead.
+17. Open Terminal pressing Ctrl + Shift + ` keys.
+18. At the bottom below your code a box opened. Make sure your in the TERMINAL tab of that box. In that tab type `python3 mcfly.py test.mcfly` and press Enter. You should see the results of your code populate in that box. If the results did not populate in the box try typing python mcfly.py test.mcfly instead.
 
 ### Steps for Running the REPL Version
 
@@ -213,5 +213,5 @@ evenOdd(3)
 12. Drag and Drop that folder into the terminal.
 13. Press Enter. You should now seen the address path to your mclfy folder in the terminal.
 14. Type `python3 mcfly.py` and press Enter. If your terminal displays `Enter McFly Code:` then Mcfly is running. If it did not display `Enter McFly Code:` then type `python mcfly.py` and press Enter.
-15. Write your McFly code in the terminal. 
+15. Write your McFly code in the terminal.
 16. To run that McFly code you wrote press Enter.
