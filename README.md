@@ -176,11 +176,6 @@ evenOdd(3)
 - Input: `"Hello World!"` Outputs: `Hello World!`
 
 
-## Upcoming Features:
-
-
-## Optimizations:
-
 ## How to run McFly on Windows:
 
 1. Open Terminal by pressing Windows Key + X on your keyboard. In the menu that appears, click on Terminal (it may also be listed as Windows PowerShell or Command Prompt).
