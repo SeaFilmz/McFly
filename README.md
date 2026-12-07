@@ -119,7 +119,7 @@ Indexes are used to access individual items in a list by their position. Indexes
 Conditionals evaluate logic and return a value from the first true branch.
 - `if` checks the first condition.
 - `elif` checks another condition if previous ones were false.
-- `else` fallback value if no conditions are true.
+- `else` provides a fallback value if no conditions are true.
 - `:` separates the conditional expression from the code to execute.
 - `end` marks the official conclusion of the conditional block.
 
